@@ -1,0 +1,31 @@
+value_rank,sku_code,ingredient_name,category,shelf_life_days,reorder_point_qty,total_units_consumed,total_orders,consumption_cost_inr,gross_dish_revenue_inr,cost_share_pct,cumulative_cost_pct,abc_class,movement_flag
+1,SKU-PRD-03,Mozzarella Cheese (kg),Proteins & Dairy,14,18.0,13847.73,6424,7200819.6,22298235.26,10.1,10.1,A,Normal / Core
+2,SKU-PRD-01,Paneer Block (kg),Proteins & Dairy,5,25.0,19317.86,6426,6954429.6,21439754.9,9.75,19.85,A,Normal / Core
+3,SKU-PRD-02,Boneless Chicken (kg),Proteins & Dairy,3,30.0,23234.23,6457,6505584.4,20244072.32,9.12,28.97,A,Normal / Core
+4,SKU-PKG-02,Leakproof Curry Containers (100/pk),Packaging & Disposables,365,25.0,19760.77,6590,5730623.3,17759075.28,8.03,37.0,A,Normal / Core
+5,SKU-PKG-01,Kraft Meal Bowls (100/pk),Packaging & Disposables,365,25.0,19857.24,6599,4765737.6,14815924.65,6.68,43.69,A,Normal / Core
+6,SKU-BEV-03,Carbonated Mixer Cans (24/case),Beverages & Sauces,60,12.0,8352.42,5795,4009161.6,12391141.32,5.62,49.31,A,Normal / Core
+7,SKU-DGS-02,Refined Cooking Oil (L),Dry Goods & Spices,120,40.0,28977.92,6039,3912019.2,12145315.77,5.48,54.79,A,Normal / Core
+8,SKU-DGS-01,Basmati Rice & Flour (kg),Dry Goods & Spices,90,50.0,36162.9,6031,3435475.5,10634138.21,4.82,59.61,A,Normal / Core
+9,SKU-PKG-04,Tamper-Evident Delivery Bags (100/pk),Packaging & Disposables,365,22.0,17428.29,6589,3137092.2,9794962.68,4.4,64.01,A,Normal / Core
+10,SKU-DGS-03,Signature Masala Blend (kg),Dry Goods & Spices,150,14.0,10093.85,6014,3129093.5,9641343.08,4.39,68.39,A,Normal / Core
+11,SKU-PRD-04,Fresh Cream & Curd (kg),Proteins & Dairy,4,22.0,17139.72,6494,2742355.2,8510372.39,3.85,72.24,A,Normal / Core
+12,SKU-BEV-04,Classic Ketchup & Chili Sachets (500/pk),Beverages & Sauces,90,18.0,12503.05,5795,2375579.5,7372443.32,3.33,75.57,A,Normal / Core
+13,SKU-PKG-03,Cutlery & Napkin Kits (250/pk),Packaging & Disposables,365,20.0,15811.0,6596,2371650.0,7327549.49,3.33,78.9,A,Normal / Core
+14,SKU-BEV-01,Iced Tea & Cold Brew Base (L),Beverages & Sauces,14,20.0,13933.45,5800,1950683.0,6063338.04,2.74,81.63,A,Normal / Core
+15,SKU-BEV-02,House Peri-Peri & Mayo Dip (L),Beverages & Sauces,21,18.0,12564.38,5821,1947478.9,6038454.06,2.73,84.36,B,Normal / Core
+16,SKU-DGS-04,Tortilla & Pizza Bases (pack),Dry Goods & Spices,7,35.0,25157.15,5996,1635214.75,5069913.25,2.29,86.65,B,Normal / Core
+17,SKU-PRH-01,Tomatoes & Onions (kg),Produce & Herbs,5,45.0,33882.66,6270,1524719.7,4731784.39,2.14,88.79,B,Normal / Core
+18,SKU-PRH-06,Garlic & Ginger Paste (kg),Produce & Herbs,10,15.0,11342.41,6315,1361089.2,4216920.5,1.91,90.7,B,Normal / Core
+19,SKU-PRH-02,Capsicum & Jalapenos (kg),Produce & Herbs,5,20.0,15014.31,6260,1276216.35,3958200.01,1.79,92.49,B,Normal / Core
+20,SKU-PRD-06,Mascarpone Tub (kg),Proteins & Dairy,10,4.0,1148.0,1148,895440.0,2777726.1,1.26,93.74,B,Normal / Core
+21,SKU-PRD-05,Tofu Specialty (kg),Proteins & Dairy,7,6.0,1747.0,1747,716270.0,2232613.04,1.0,94.75,B,Normal / Core
+22,SKU-PRH-03,Fresh Coriander & Mint (kg),Produce & Herbs,2,12.0,9010.32,6276,630722.4,1953770.35,0.88,95.63,B,Normal / Core
+23,SKU-BEV-05,Matcha Latte Concentrate (L),Beverages & Sauces,30,3.0,845.4,845,583326.0,1797847.91,0.82,96.45,C,Slow Mover Review
+24,SKU-BEV-06,Artisanal Kombucha Bottles (12/case),Beverages & Sauces,45,4.0,1034.0,1034,558360.0,1753682.76,0.78,97.23,C,Slow Mover Review
+25,SKU-DGS-05,Saffron & Truffle Salt (g/unit),Dry Goods & Spices,180,3.0,823.0,823,534950.0,1671557.93,0.75,97.98,C,Slow Mover Review
+26,SKU-PKG-05,Party Platter Boxes (25/pk),Packaging & Disposables,365,4.0,1147.0,1147,367040.0,1153015.44,0.51,98.5,C,Slow Mover Review
+27,SKU-DGS-06,Gluten-Free Buckwheat (kg),Dry Goods & Spices,90,5.0,1382.72,1383,331852.8,1027568.92,0.47,98.96,C,Slow Mover Review
+28,SKU-PRH-05,Baby Spinach Microgreens (kg),Produce & Herbs,2,4.0,1146.0,1146,297960.0,922925.08,0.42,99.38,C,Slow Mover Review
+29,SKU-PRH-04,Exotic Lettuce & Basil (kg),Produce & Herbs,3,5.0,1338.0,1338,294360.0,912505.6,0.41,99.79,C,Slow Mover Review
+30,SKU-PKG-06,Wooden Skewers (500/pk),Packaging & Disposables,365,5.0,1335.0,1335,146850.0,454841.55,0.21,100.0,C,Slow Mover Review

@@ -1,0 +1,75 @@
+outlet_id,outlet_name,city_zone,kitchen_tier,sku_code,ingredient_name,category,logged_days,stockout_days,stockout_rate_pct,total_stockout_minutes,repeat_back_to_back_stockout_days,outlet_stockout_rank,network_stockout_rank
+5,CK-05 Makarpura Hub,South Zone,High-Volume Hub,SKU-DGS-04,Tortilla & Pizza Bases (pack),Dry Goods & Spices,122,3,2.46,508,1,1,1
+9,CK-09 Waghodia Hub,East Zone,High-Volume Hub,SKU-PRH-06,Garlic & Ginger Paste (kg),Produce & Herbs,122,3,2.46,475,1,1,2
+8,CK-08 Nizampura Pod,North Zone,Express Pod,SKU-PRD-03,Mozzarella Cheese (kg),Proteins & Dairy,122,3,2.46,435,1,1,3
+7,CK-07 Karelibaug Kitchen,North Zone,Standard Kitchen,SKU-PRH-03,Fresh Coriander & Mint (kg),Produce & Herbs,122,2,1.64,399,1,1,4
+2,CK-02 Gotri Kitchen,West Zone,Standard Kitchen,SKU-PKG-03,Cutlery & Napkin Kits (250/pk),Packaging & Disposables,122,2,1.64,389,1,1,5
+6,CK-06 Tarsali Pod,South Zone,Express Pod,SKU-PKG-04,Tamper-Evident Delivery Bags (100/pk),Packaging & Disposables,122,2,1.64,383,1,1,6
+3,CK-03 Akota Pod,West Zone,Express Pod,SKU-PRD-02,Boneless Chicken (kg),Proteins & Dairy,122,2,1.64,369,1,1,7
+9,CK-09 Waghodia Hub,East Zone,High-Volume Hub,SKU-BEV-01,Iced Tea & Cold Brew Base (L),Beverages & Sauces,122,2,1.64,344,1,2,8
+9,CK-09 Waghodia Hub,East Zone,High-Volume Hub,SKU-PKG-04,Tamper-Evident Delivery Bags (100/pk),Packaging & Disposables,122,2,1.64,333,0,3,9
+2,CK-02 Gotri Kitchen,West Zone,Standard Kitchen,SKU-PRD-03,Mozzarella Cheese (kg),Proteins & Dairy,122,2,1.64,327,1,2,10
+2,CK-02 Gotri Kitchen,West Zone,Standard Kitchen,SKU-PRH-03,Fresh Coriander & Mint (kg),Produce & Herbs,122,2,1.64,322,1,3,11
+1,CK-01 Alkapuri Hub,West Zone,High-Volume Hub,SKU-BEV-04,Classic Ketchup & Chili Sachets (500/pk),Beverages & Sauces,122,2,1.64,314,1,1,12
+2,CK-02 Gotri Kitchen,West Zone,Standard Kitchen,SKU-BEV-01,Iced Tea & Cold Brew Base (L),Beverages & Sauces,122,2,1.64,300,0,4,13
+9,CK-09 Waghodia Hub,East Zone,High-Volume Hub,SKU-PKG-01,Kraft Meal Bowls (100/pk),Packaging & Disposables,122,2,1.64,294,0,4,14
+4,CK-04 Manjalpur Kitchen,South Zone,Standard Kitchen,SKU-PRD-04,Fresh Cream & Curd (kg),Proteins & Dairy,122,2,1.64,244,0,1,15
+6,CK-06 Tarsali Pod,South Zone,Express Pod,SKU-PKG-03,Cutlery & Napkin Kits (250/pk),Packaging & Disposables,122,2,1.64,238,0,2,16
+2,CK-02 Gotri Kitchen,West Zone,Standard Kitchen,SKU-PRD-01,Paneer Block (kg),Proteins & Dairy,122,2,1.64,174,0,5,17
+11,CK-11 Sama Express,North Zone,Express Pod,SKU-PKG-04,Tamper-Evident Delivery Bags (100/pk),Packaging & Disposables,122,2,1.64,158,0,1,18
+12,CK-12 Sayajigunj Central,Central Zone,High-Volume Hub,SKU-PRH-03,Fresh Coriander & Mint (kg),Produce & Herbs,122,2,1.64,136,0,1,19
+11,CK-11 Sama Express,North Zone,Express Pod,SKU-PRH-03,Fresh Coriander & Mint (kg),Produce & Herbs,122,2,1.64,116,0,2,20
+1,CK-01 Alkapuri Hub,West Zone,High-Volume Hub,SKU-PRH-03,Fresh Coriander & Mint (kg),Produce & Herbs,122,2,1.64,114,0,2,21
+4,CK-04 Manjalpur Kitchen,South Zone,Standard Kitchen,SKU-PKG-01,Kraft Meal Bowls (100/pk),Packaging & Disposables,122,1,0.82,275,0,2,22
+11,CK-11 Sama Express,North Zone,Express Pod,SKU-PRD-01,Paneer Block (kg),Proteins & Dairy,122,1,0.82,265,0,3,23
+5,CK-05 Makarpura Hub,South Zone,High-Volume Hub,SKU-PRH-03,Fresh Coriander & Mint (kg),Produce & Herbs,122,1,0.82,239,0,2,24
+1,CK-01 Alkapuri Hub,West Zone,High-Volume Hub,SKU-DGS-04,Tortilla & Pizza Bases (pack),Dry Goods & Spices,122,1,0.82,232,0,3,25
+2,CK-02 Gotri Kitchen,West Zone,Standard Kitchen,SKU-PRH-02,Capsicum & Jalapenos (kg),Produce & Herbs,122,1,0.82,231,0,6,26
+8,CK-08 Nizampura Pod,North Zone,Express Pod,SKU-PKG-04,Tamper-Evident Delivery Bags (100/pk),Packaging & Disposables,122,1,0.82,202,0,2,27
+10,CK-10 Harni Kitchen,East Zone,Standard Kitchen,SKU-PKG-02,Leakproof Curry Containers (100/pk),Packaging & Disposables,122,1,0.82,201,0,1,28
+8,CK-08 Nizampura Pod,North Zone,Express Pod,SKU-DGS-02,Refined Cooking Oil (L),Dry Goods & Spices,122,1,0.82,191,0,3,29
+10,CK-10 Harni Kitchen,East Zone,Standard Kitchen,SKU-PRH-01,Tomatoes & Onions (kg),Produce & Herbs,122,1,0.82,191,0,2,29
+4,CK-04 Manjalpur Kitchen,South Zone,Standard Kitchen,SKU-PRH-01,Tomatoes & Onions (kg),Produce & Herbs,122,1,0.82,189,0,3,30
+12,CK-12 Sayajigunj Central,Central Zone,High-Volume Hub,SKU-DGS-04,Tortilla & Pizza Bases (pack),Dry Goods & Spices,122,1,0.82,181,0,2,31
+5,CK-05 Makarpura Hub,South Zone,High-Volume Hub,SKU-DGS-03,Signature Masala Blend (kg),Dry Goods & Spices,122,1,0.82,171,0,3,32
+5,CK-05 Makarpura Hub,South Zone,High-Volume Hub,SKU-PKG-03,Cutlery & Napkin Kits (250/pk),Packaging & Disposables,122,1,0.82,171,0,3,32
+5,CK-05 Makarpura Hub,South Zone,High-Volume Hub,SKU-PKG-01,Kraft Meal Bowls (100/pk),Packaging & Disposables,122,1,0.82,163,0,4,33
+8,CK-08 Nizampura Pod,North Zone,Express Pod,SKU-BEV-04,Classic Ketchup & Chili Sachets (500/pk),Beverages & Sauces,122,1,0.82,162,0,4,34
+1,CK-01 Alkapuri Hub,West Zone,High-Volume Hub,SKU-PKG-01,Kraft Meal Bowls (100/pk),Packaging & Disposables,122,1,0.82,161,0,4,35
+11,CK-11 Sama Express,North Zone,Express Pod,SKU-DGS-04,Tortilla & Pizza Bases (pack),Dry Goods & Spices,122,1,0.82,116,0,4,36
+8,CK-08 Nizampura Pod,North Zone,Express Pod,SKU-BEV-03,Carbonated Mixer Cans (24/case),Beverages & Sauces,122,1,0.82,113,0,5,37
+7,CK-07 Karelibaug Kitchen,North Zone,Standard Kitchen,SKU-PRH-02,Capsicum & Jalapenos (kg),Produce & Herbs,122,1,0.82,112,0,2,38
+1,CK-01 Alkapuri Hub,West Zone,High-Volume Hub,SKU-PRD-01,Paneer Block (kg),Proteins & Dairy,122,1,0.82,107,0,5,39
+3,CK-03 Akota Pod,West Zone,Express Pod,SKU-PKG-03,Cutlery & Napkin Kits (250/pk),Packaging & Disposables,122,1,0.82,106,0,2,40
+7,CK-07 Karelibaug Kitchen,North Zone,Standard Kitchen,SKU-BEV-02,House Peri-Peri & Mayo Dip (L),Beverages & Sauces,122,1,0.82,106,0,3,40
+10,CK-10 Harni Kitchen,East Zone,Standard Kitchen,SKU-BEV-05,Matcha Latte Concentrate (L),Beverages & Sauces,122,1,0.82,105,0,3,41
+1,CK-01 Alkapuri Hub,West Zone,High-Volume Hub,SKU-PRH-06,Garlic & Ginger Paste (kg),Produce & Herbs,122,1,0.82,104,0,6,42
+3,CK-03 Akota Pod,West Zone,Express Pod,SKU-DGS-02,Refined Cooking Oil (L),Dry Goods & Spices,122,1,0.82,104,0,3,42
+11,CK-11 Sama Express,North Zone,Express Pod,SKU-PRD-04,Fresh Cream & Curd (kg),Proteins & Dairy,122,1,0.82,93,0,5,43
+7,CK-07 Karelibaug Kitchen,North Zone,Standard Kitchen,SKU-BEV-03,Carbonated Mixer Cans (24/case),Beverages & Sauces,122,1,0.82,87,0,4,44
+10,CK-10 Harni Kitchen,East Zone,Standard Kitchen,SKU-BEV-03,Carbonated Mixer Cans (24/case),Beverages & Sauces,122,1,0.82,82,0,4,45
+9,CK-09 Waghodia Hub,East Zone,High-Volume Hub,SKU-PRD-04,Fresh Cream & Curd (kg),Proteins & Dairy,122,1,0.82,79,0,5,46
+12,CK-12 Sayajigunj Central,Central Zone,High-Volume Hub,SKU-PRD-04,Fresh Cream & Curd (kg),Proteins & Dairy,122,1,0.82,79,0,3,46
+6,CK-06 Tarsali Pod,South Zone,Express Pod,SKU-PKG-01,Kraft Meal Bowls (100/pk),Packaging & Disposables,122,1,0.82,72,0,3,47
+3,CK-03 Akota Pod,West Zone,Express Pod,SKU-PRH-03,Fresh Coriander & Mint (kg),Produce & Herbs,122,1,0.82,71,0,4,48
+3,CK-03 Akota Pod,West Zone,Express Pod,SKU-PRH-02,Capsicum & Jalapenos (kg),Produce & Herbs,122,1,0.82,70,0,5,49
+4,CK-04 Manjalpur Kitchen,South Zone,Standard Kitchen,SKU-PRH-06,Garlic & Ginger Paste (kg),Produce & Herbs,122,1,0.82,66,0,4,50
+4,CK-04 Manjalpur Kitchen,South Zone,Standard Kitchen,SKU-PKG-04,Tamper-Evident Delivery Bags (100/pk),Packaging & Disposables,122,1,0.82,63,0,5,51
+5,CK-05 Makarpura Hub,South Zone,High-Volume Hub,SKU-PKG-02,Leakproof Curry Containers (100/pk),Packaging & Disposables,122,1,0.82,63,0,5,51
+11,CK-11 Sama Express,North Zone,Express Pod,SKU-DGS-03,Signature Masala Blend (kg),Dry Goods & Spices,122,1,0.82,62,0,6,52
+11,CK-11 Sama Express,North Zone,Express Pod,SKU-PKG-01,Kraft Meal Bowls (100/pk),Packaging & Disposables,122,1,0.82,61,0,7,53
+12,CK-12 Sayajigunj Central,Central Zone,High-Volume Hub,SKU-PKG-02,Leakproof Curry Containers (100/pk),Packaging & Disposables,122,1,0.82,61,0,4,53
+4,CK-04 Manjalpur Kitchen,South Zone,Standard Kitchen,SKU-PRH-03,Fresh Coriander & Mint (kg),Produce & Herbs,122,1,0.82,60,0,6,54
+8,CK-08 Nizampura Pod,North Zone,Express Pod,SKU-PKG-02,Leakproof Curry Containers (100/pk),Packaging & Disposables,122,1,0.82,58,0,6,55
+5,CK-05 Makarpura Hub,South Zone,High-Volume Hub,SKU-PRH-01,Tomatoes & Onions (kg),Produce & Herbs,122,1,0.82,57,0,6,56
+10,CK-10 Harni Kitchen,East Zone,Standard Kitchen,SKU-BEV-01,Iced Tea & Cold Brew Base (L),Beverages & Sauces,122,1,0.82,54,0,5,57
+5,CK-05 Makarpura Hub,South Zone,High-Volume Hub,SKU-PRD-02,Boneless Chicken (kg),Proteins & Dairy,122,1,0.82,53,0,7,58
+6,CK-06 Tarsali Pod,South Zone,Express Pod,SKU-DGS-06,Gluten-Free Buckwheat (kg),Dry Goods & Spices,122,1,0.82,48,0,4,59
+11,CK-11 Sama Express,North Zone,Express Pod,SKU-PRH-01,Tomatoes & Onions (kg),Produce & Herbs,122,1,0.82,48,0,8,59
+8,CK-08 Nizampura Pod,North Zone,Express Pod,SKU-DGS-01,Basmati Rice & Flour (kg),Dry Goods & Spices,122,1,0.82,47,0,7,60
+3,CK-03 Akota Pod,West Zone,Express Pod,SKU-DGS-03,Signature Masala Blend (kg),Dry Goods & Spices,122,1,0.82,43,0,6,61
+7,CK-07 Karelibaug Kitchen,North Zone,Standard Kitchen,SKU-PRH-01,Tomatoes & Onions (kg),Produce & Herbs,122,1,0.82,42,0,5,62
+10,CK-10 Harni Kitchen,East Zone,Standard Kitchen,SKU-DGS-02,Refined Cooking Oil (L),Dry Goods & Spices,122,1,0.82,41,0,6,63
+6,CK-06 Tarsali Pod,South Zone,Express Pod,SKU-BEV-03,Carbonated Mixer Cans (24/case),Beverages & Sauces,122,1,0.82,37,0,5,64
+1,CK-01 Alkapuri Hub,West Zone,High-Volume Hub,SKU-DGS-01,Basmati Rice & Flour (kg),Dry Goods & Spices,122,1,0.82,32,0,7,65
+10,CK-10 Harni Kitchen,East Zone,Standard Kitchen,SKU-DGS-04,Tortilla & Pizza Bases (pack),Dry Goods & Spices,122,1,0.82,25,0,7,66
